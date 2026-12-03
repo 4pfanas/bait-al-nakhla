@@ -21,4 +21,4 @@ export const site = {
 export const whatsappLink = (lang: Lang) =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappMessage[lang])}`;
 
-export const pathFor = (lang: Lang) => (lang === 'ar' ? '/ar/' : '/');
+export const pathFor = (lang: Lang) => `${import.meta.env.BASE_URL.replace(/\/$/, '')}${lang === 'ar' ? '/ar/' : '/'}`;

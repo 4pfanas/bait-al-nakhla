@@ -64,7 +64,7 @@ const jsonLd = {
     <link rel="alternate" hreflang="ar" href={arUrl} />
     <link rel="alternate" hreflang="x-default" href={enUrl} />
     <meta name="theme-color" content={site.themeColor} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`} />
 
     <meta property="og:type" content="website" />
     <meta property="og:title" content={c.meta.title} />
