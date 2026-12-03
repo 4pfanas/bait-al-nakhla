@@ -2,6 +2,8 @@
 
 # Bait Al Nakhla · بيت النخلة
 
+**Live demo:** https://4pfanas.github.io/bait-al-nakhla/
+
 **A bilingual, dark‑luxury restaurant website concept, built in Astro with cinematic scroll motion.**
 
 English + Arabic (RTL) · Astro · Tailwind CSS v4 · GSAP ScrollTrigger · Lenis
